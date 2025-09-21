@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caron Kyllian</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a8a',
+            secondary: '#3b82f6',
+            accent: '#60a5fa'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            title: ['Merriweather', 'serif']
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: 0, transform: 'translateY(20px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' }
+            }
+          },
+          animation: {
+            fadeUp: 'fadeUp 1s ease-out forwards'
+          }
+        }
+      },
+      darkMode: 'class'
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans dark:bg-gray-900 dark:text-gray-100">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/70 dark:bg-gray-900/70 backdrop-blur-md shadow-sm">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-xl font-title font-bold text-primary">Caron Kyllian</h1>
+      <ul class="flex gap-6 text-sm font-medium">
+        <li><a href="#about" class="hover:text-secondary transition">À propos</a></li>
+        <li><a href="#projects" class="hover:text-secondary transition">Projets</a></li>
+        <li><a href="#gallery" class="hover:text-secondary transition">Galerie</a></li>
+        <li><a href="#skills" class="hover:text-secondary transition">Compétences</a></li>
+        <li><a href="#contact" class="hover:text-secondary transition">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center relative overflow-hidden bg-gradient-to-br from-primary to-secondary text-white">
+    <h1 class="text-5xl md:text-6xl font-title font-bold animate-fadeUp">Bonjour, je suis <span class="text-accent">Kyllian</span></h1>
+    <p class="mt-6 text-xl md:text-2xl animate-fadeUp">Photographe et vidéaste</p>
+    <a href="#projects" class="mt-10 px-6 py-3 bg-white text-primary font-semibold rounded-lg shadow hover:bg-gray-100 transition">Voir mes projets</a>
+    <!-- Décorations subtiles -->
+    <div class="absolute top-20 left-10 w-32 h-32 bg-accent rounded-full blur-3xl opacity-20"></div>
+    <div class="absolute bottom-20 right-10 w-40 h-40 bg-secondary rounded-full blur-3xl opacity-20"></div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about" class="py-24 px-6 bg-white dark:bg-gray-900">
+    <div class="max-w-4xl mx-auto text-center animate-fadeUp">
+      <h2 class="text-3xl font-title font-bold text-primary mb-6">À propos de moi</h2>
+      <p class="text-lg leading-relaxed text-gray-600 dark:text-gray-300">
+        Passionné par l'audiovisuel, j’aime créer des projets clairs, élégants et fonctionnels. Mon approche privilégie la simplicité et l’efficacité.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projects" class="py-24 px-6 bg-gray-100 dark:bg-gray-800">
+    <div class="max-w-6xl mx-auto text-center animate-fadeUp">
+      <h2 class="text-3xl font-title font-bold text-secondary mb-12">Mes Projets</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+          <img src="image/photo9.JPG" alt="Projet 1" class="w-full">
+          <div class="p-5 text-left">
+            <h3 class="text-xl font-bold text-primary mb-2">Tennis</h3>
+            <p class="text-gray-600 dark:text-gray-300">Entre raquette et balles</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+          <img src="image/photo12.JPG" alt="Projet 2" class="w-full">
+          <div class="p-5 text-left">
+            <h3 class="text-xl font-bold text-primary mb-2">Voiture</h3>
+            <p class="text-gray-600 dark:text-gray-300">Entendez vous ce moteur ?</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+          <img src="image/photo11.JPG" alt="Projet 3" class="w-full">
+          <div class="p-5 text-left">
+            <h3 class="text-xl font-bold text-primary mb-2">Portrait</h3>
+            <p class="text-gray-600 dark:text-gray-300">Ses murs ont beaucoup de choses à dire</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie -->
+  <section id="gallery" class="py-24 px-6 bg-white dark:bg-gray-900">
+    <div class="max-w-6xl mx-auto text-center animate-fadeUp">
+      <h2 class="text-3xl font-title font-bold text-primary mb-12">Ma Galerie</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <img src="image/photo1.JPG" alt="Photo 1" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo2.JPG" alt="Photo 2" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo3.jpg" alt="Photo 3" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo4.JPG" alt="Photo 4" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo5.JPG" alt="Photo 5" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo6.JPG" alt="Photo 6" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo7.JPG" alt="Photo 7" class="rounded-lg shadow-md hover:opacity-90 transition">
+        <img src="image/photo8.JPG" alt="Photo 8" class="rounded-lg shadow-md hover:opacity-90 transition">
+      </div>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section id="skills" class="py-24 px-6 bg-gray-100 dark:bg-gray-800">
+    <div class="max-w-5xl mx-auto text-center animate-fadeUp">
+      <h2 class="text-3xl font-title font-bold text-secondary mb-12">Compétences</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <span class="p-4 bg-gray-100 dark:bg-gray-700 rounded-lg shadow hover:scale-105 transition">Lightroom</span>
+        <span class="p-4 bg-gray-100 dark:bg-gray-700 rounded-lg shadow hover:scale-105 transition">Photoshop</span>
+        <span class="p-4 bg-gray-100 dark:bg-gray-700 rounded-lg shadow hover:scale-105 transition">Premiere Pro</span>
+        <span class="p-4 bg-gray-100 dark:bg-gray-700 rounded-lg shadow hover:scale-105 transition">DaVinci Resolve</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6 bg-white dark:bg-gray-900">
+    <div class="max-w-3xl mx-auto text-center animate-fadeUp">
+      <h2 class="text-3xl font-title font-bold text-primary mb-6">Contact</h2>
+      <p class="mb-10 text-gray-600 dark:text-gray-300">Discutons de ton projet, je serai ravi d’échanger avec toi.</p>
+      <form class="space-y-6">
+        <input type="text" placeholder="Nom" class="w-full p-4 rounded-lg border dark:bg-gray-700 dark:border-gray-600 focus:ring-2 focus:ring-secondary">
+        <input type="email" placeholder="Email" class="w-full p-4 rounded-lg border dark:bg-gray-700 dark:border-gray-600 focus:ring-2 focus:ring-secondary">
+        <textarea placeholder="Message" rows="5" class="w-full p-4 rounded-lg border dark:bg-gray-700 dark:border-gray-600 focus:ring-2 focus:ring-secondary"></textarea>
+        <button class="px-8 py-3 bg-primary text-white rounded-lg shadow hover:bg-secondary transition">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-gray-100 dark:bg-gray-800 border-t dark:border-gray-700">
+    <p class="text-sm text-gray-500 dark:text-gray-400">&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
